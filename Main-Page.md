@@ -13,5 +13,7 @@ You must then select your output directory. This is the directory to which Conde
 ### Web Artefact Discovery
 The web artefact discovery should be the first tool that you use on any dataset. It will discover all files in the config and httpcache directories of the Steam folder. While not all of these files are inherently relevant to the web artefacts, many of those that aren't still have relevance to the Steam installation overall and are helpful in determining further information about the installation (the .vdf files for example).
 
+### Web Artefact Copying
+
 
 
