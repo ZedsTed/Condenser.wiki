@@ -2,6 +2,7 @@
 
 ## About
 Condenser is a piece of software designed and developed with the aim of assisting digital forensic practitioners in the recovery and preliminary analysis of Steam in-game web browser artefacts.
+Please note that Condenser is Alpha software and should be heavily tested before using it for any data that needs to be reliably analysed. Furthermore, it is paramount that it's not used on any original data sets, please ensure you're using it on only copies of data.
 
 
 ## User Guide
@@ -36,5 +37,16 @@ The cookies database reader opens the Cookies file in config/htmlcache/ and pres
 
 ### File Carving
 **Carving Folder Contents**
+The option to carve a folder content's is available via the Tools menu. It will recursively carve out the contents of a folder, all the folders and files within them. It carves for the following files:
+* GIFs
+* JPGs
+* FLVs
+* PNGs
+* HTML
+
+It will output them into the folder carve_results/ and a different sub-folder for each file type carved.
 
 
+### Logging
+The log path is by default C:\Condenser\logs\ and the file log.txt is the only log currently created by Condenser.
+Each tool has its own prefix to each line of log output which assists with the debugging of any issues that occurs.
