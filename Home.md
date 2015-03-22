@@ -36,7 +36,7 @@ The CSV file is created at csv_output/ inside the specified output directory.
 The cookies database reader opens the Cookies file in config/htmlcache/ and presents it in the data grid view in the lower half of the user interface of Condenser.
 
 ### File Carving
-**Carving Folder Contents**
+**Carving Folder Contents**  
 The option to carve a folder content's is available via the Tools menu. It will recursively carve out the contents of a folder, all the folders and files within them. It carves for the following files:
 * GIFs
 * JPGs
